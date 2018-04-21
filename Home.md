@@ -1,0 +1,1 @@
+git clone https://github.com/permag-ir/permag.ir.git && cd permag.ir && chmod +x permag.sh && ./permag.sh install && ./permag.sh
